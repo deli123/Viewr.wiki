@@ -9,5 +9,3 @@ Welcome to the Viewr wiki!
 + [Sample State](sample-state)
 + [Frontend routes and components](frontend-routes)
 + [Backend routes](backend-routes)
-
-
