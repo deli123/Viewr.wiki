@@ -7,12 +7,14 @@
         title: "bluebirds like blueberries",
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
         userId: 11,
+        albumId: nil
       },
       2: {
         id: 2,
         title: "bluebirds also like blue potatoes",
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
         userId: 25,
+        albumId: nil
       },
       3: {
         id: 3,
@@ -25,12 +27,13 @@
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",       
+        username: "blue_macaw",
+        imageUrl: nil       
       },
       25: {
         id: 25,
         username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        imageUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     },
     albums: {
@@ -38,7 +41,6 @@
            id: 1, 
            title: "sightseeing",
            userId: 11,
-           photoId: 3,
         }
     },
     comments: {

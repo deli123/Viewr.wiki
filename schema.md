@@ -8,6 +8,7 @@
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
+| `image_url`       | string    |                           |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -28,8 +29,10 @@
 | `album_id`           | integer   | indexed, foreign key           |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
+
 + `user_id` references `users`
 + index on `user_id`
++ index on `album_id`
 + `belongs_to user`
 + `belongs_to album`
 + `has_many comments`
@@ -62,6 +65,8 @@
 
 + `author_id` references `users`  
 + `photo_id` references `photos`
++ index on `author_id`
++ index on `photo_id`
 + `belongs_to photo`
 + `belongs_to user`
 
@@ -75,4 +80,5 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `photo_id` references `photos`
++ index on `photo_id`
 + `belongs_to photo`
