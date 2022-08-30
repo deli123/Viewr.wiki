@@ -31,7 +31,7 @@
 
 ### `comments`
 + `GET /api/comments` - returns relevant comments (filtered by `data`/`params`)
-+ `GET /api/comments/:id` - returns comments
++ `GET /api/comments/:id` - returns a comment
 + `POST /api/comments` - creates a comment
 + `PATCH /api/comments/:id` - edit a comment
 + `DELETE /api/comments/:id` - remove a comment

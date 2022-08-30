@@ -16,5 +16,7 @@
   + `PhotoForm`
 + `/photos/:photoId`
   + `PhotoShow`
+  + `CommentComponent`
+    + `CommentIndexItem`
 + `/photos/:photoId/edit`
   + `PhotoForm`

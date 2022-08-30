@@ -43,13 +43,11 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `title`           | string    | not null                       |
-| `user_id`         | integer   | not null, indexed, foreign key |
-| `photo_id`        | integer   | indexed, unique, foreign key   |     
+| `user_id`         | integer   | not null, indexed, foreign key |   
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users` 
-+ `photo_id` references `photos` 
 + `belongs_to user`
 + `has_many photos`
   
