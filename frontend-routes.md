@@ -16,7 +16,8 @@
   + `PhotoForm`
 + `/photos/:photoId`
   + `PhotoShow`
+  + `PhotoForm (Edit Title/Description)`
   + `CommentComponent`
     + `CommentIndexItem`
-+ `/photos/:photoId/edit`
-  + `PhotoForm`
+  + `TagComponent`
+    + `TagIndexItem`

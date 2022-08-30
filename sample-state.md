@@ -6,6 +6,7 @@
         id: 1,
         title: "bluebirds like blueberries",
         description: "my first photo",
+        imageUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
         userId: 11,
         albumId: nil
       },
@@ -13,6 +14,7 @@
         id: 2,
         title: "bluebirds also like blue potatoes",
         description: "caught on the way home",
+        imageUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
         userId: 25,
         albumId: nil
       },
@@ -20,6 +22,7 @@
         id: 3,
         title: "bluebirds are more like fruit",
         description: "mood",
+        imageUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
         userId: 11,
         albumId: 1,
       }
@@ -27,11 +30,13 @@
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",     
+        username: "blue_macaw",
+        imageUrl: nil  
       },
       25: {
         id: 25,
         username: "blue_toucan",
+        imageUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
       }
     },
     albums: {
