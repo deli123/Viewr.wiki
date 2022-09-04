@@ -2,7 +2,7 @@ Welcome to the Viewr wiki!
 
 # Viewr Design Documents
 
-[Viewr Live]()
+[Viewr Live](https://viewrr.herokuapp.com/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
