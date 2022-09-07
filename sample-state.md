@@ -61,6 +61,13 @@
            photoId: 3,
         }
     },
+    likes: {
+        1: {
+           id: 1, 
+           userId: 11,
+           photoId: 1,
+        }
+    },
   },
   ui: {
     loading: true/false,
